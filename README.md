@@ -61,7 +61,7 @@
 | **Dr. Rajesh Mehta** | `Manager` | `rajesh.mehta@bankguard.ai` | `SecOps@2026Pass` | Head of SecOps Threat Intelligence |
 | **Ayesha Patel** | `Auditor` | `ayesha.patel@bankguard.ai` | `AuditPass#2026` | AML Fraud & Compliance Auditor |
 | **Devendra Kulkarni** | `Employee` | `devendra.kulkarni@bankguard.ai` | `Support2026!` | Customer Support Operations |
-| **Harsh Ganeshwade** | `Customer` | `harshganeshwade@gmail.com` | `HarshPass2026!` | Principal Systems Engineer (HNWI) |
+| **Sumedh Bhurke** | `Customer` | `sumedhbhurke@gmail.com` | `SumedhPass2026!` | Principal Systems Engineer (HNWI) |
 
 ---
 
